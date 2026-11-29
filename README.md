@@ -1,109 +1,99 @@
-<h1 align="center">Hello, Friends! 👋</h1>
+<h1 align="center">Hi, I'm Tirthraj Raval</h1>
 
 <p align="center">
-    <b>Welcome to my page!</b><br><br>
-    </p>
-    <p align="center">
-    <a href="https://github.com/Tirthraj-Raval">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=3500&pause=1000&color=007CF0&center=true&vCenter=true&width=700&height=70&lines=Hi+There!+👋;I'm+Tirthraj+Raval!;Web+Development+Enthusiast+🌐;Cloud+Explorer+☁️;OS+%26+Networking+Nerd+🖥️;Always+Learning+Something+New+🚀" />
-    </a>
-    </p>
-<br>
-    <p align="center">
-    <a href="https://www.linkedin.com/in/tirthraj-raval-773422263?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app">
-        <img src="https://img.shields.io/badge/LinkedIn-blue?style=flat-square&logo=linkedin" alt="LinkedIn">
-    </a>
-    
-    
- 
+  <b>Software Development Engineer at Infinite Enterprise Consulting, Ahmedabad</b>
 </p>
-
-### Languages
-[![Python](https://img.shields.io/badge/python-black?style=for-the-badge&logo=python)](https://github.com/Tirthraj-Raval)
-[![Java](https://img.shields.io/badge/java-black?style=for-the-badge&logo=openjdk)](https://github.com/Tirthraj-Raval)
-[![C++](https://img.shields.io/badge/c++-black?style=for-the-badge&logo=cplusplus)](https://github.com/Tirthraj-Raval)
-[![C](https://img.shields.io/badge/c-black?style=for-the-badge&logo=c)](https://github.com/Tirthraj-Raval)
-[![SQL](https://img.shields.io/badge/sql-black?style=for-the-badge&logo=mysql)](https://github.com/Tirthraj-Raval)
-[![JavaScript](https://img.shields.io/badge/JavaScript-black?style=for-the-badge&logo=javascript)](https://github.com/Tirthraj-Raval)
-[![MongoDB](https://img.shields.io/badge/MongoDB-black?style=for-the-badge&logo=mongodb)](https://github.com/Tirthraj-Raval)
-
-
-
-
-### Familiar with following AWS Frameworks
-[![Amazon S3](https://img.shields.io/badge/Amazon%20S3-black?style=for-the-badge&logo=amazon-s3)](https://github.com/Tirthraj-Raval)
-[![Amazon EC2](https://img.shields.io/badge/Amazon%20EC2-black?style=for-the-badge&logo=amazon-ec2)](https://github.com/Tirthraj-Raval)
-[![Amazon RDS](https://img.shields.io/badge/Amazon%20RDS-black?style=for-the-badge&logo=amazon-rds)](https://github.com/Tirthraj-Raval)
-[![AWS Lambda](https://img.shields.io/badge/AWS%20Lambda-black?style=for-the-badge&logo=aws-lambda)](https://github.com/Tirthraj-Raval)
-[![Amazon DynamoDB](https://img.shields.io/badge/Amazon%20DynamoDB-black?style=for-the-badge&logo=amazon-dynamodb)](https://github.com/Tirthraj-Raval)
-[![Amazon CloudFront](https://img.shields.io/badge/Amazon%20CloudFront-black?style=for-the-badge&logo=amazon-cloudfront)](https://github.com/Tirthraj-Raval)
-[![Amazon VPC](https://img.shields.io/badge/Amazon%20VPC-black?style=for-the-badge&logo=amazon-vpc)](https://github.com/Tirthraj-Raval)
-[![Amazon SNS](https://img.shields.io/badge/Amazon%20SNS-black?style=for-the-badge&logo=amazon-sns)](https://github.com/Tirthraj-Raval)
-[![Amazon CloudWatch](https://img.shields.io/badge/Amazon%20CloudWatch-black?style=for-the-badge&logo=amazon-cloudwatch)](https://github.com/Tirthraj-Raval)
-
-
-### Python libs that I have learned
-
-[![Pandas](https://img.shields.io/badge/pandas-black?style=for-the-badge&logo=pandas&logoColor=blue)](https://github.com/Tirthraj-Raval)
-[![NumPy](https://img.shields.io/badge/numpy-black?style=for-the-badge&logo=numpy&logoColor=green)](https://github.com/Tirthraj-Raval)
-[![Matplotlib](https://img.shields.io/badge/Matplotlib-black?style=for-the-badge&logo=plotly&logoColor=white)](https://github.com/Tirthraj-Raval)
-[![Pygame](https://img.shields.io/badge/Pygame-black?style=for-the-badge&logo=python&logoColor=blue)](https://github.com/Tirthraj-Raval)
-
-
-
-
-
-### Technologies & Frameworks
-[![React](https://img.shields.io/badge/React-black?style=for-the-badge&logo=React)](https://github.com/Tirthraj-Raval)
-[![Next](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=nextdotjs)](https://github.com/Tirthraj-Raval)
-[![flask](https://img.shields.io/badge/flask-black?style=for-the-badge&logo=flask)](https://github.com/Tirthraj-Raval)
-[![HTML5](https://img.shields.io/badge/html5-black?style=for-the-badge&logo=html5)](https://github.com/Tirthraj-Raval)
-[![CSS3](https://img.shields.io/badge/css3-black?style=for-the-badge&logo=css3)](https://github.com/Tirthraj-Raval)
-
-
-### OS
-[![Linux](https://img.shields.io/badge/linux-black?style=for-the-badge&logo=Linux)](https://github.com/Tirthraj-Raval)
-[![Windows](https://img.shields.io/badge/Windows-black?style=for-the-badge&logo=Windows)](https://github.com/Tirthraj-Raval)
-
-
-
-
-<p>
-    <i>
-        For any inquiries or oppurtunities, please feel free to contact me at:<br>
-        <a href="mailto:tirthrajraval1604@gmail.com">tirtrajraval1604@gmail.com</a><br>
-    </i>
-</p>   
-
-
-Here are some facts about me:
-
-- 🔭 I’m currently working on My Personal Projects.
-- 🌱 I’m currently learning Advanced Backend and Blockchain Technology
-- 💬 Ask me about: Web Development 😊
-- 📫 How to reach me: Through Linked In 
-- 😄 Pronouns: He/Him
-- ⚡ Fun fact: Am very enthusiast about cars.
-
-<div style="margin-bottom : 80px"></div>
-
-<!-- Tirthraj-Raval/Tirthraj-Raval is a ✨special ✨ repository that you can use to add a README.md to your GitHub profile. -->
-
 
 <p align="center">
   <a href="https://github.com/Tirthraj-Raval">
-    <img src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Tirthraj-Raval&theme=transparent" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&duration=3500&pause=1000&color=007CF0&center=true&vCenter=true&width=800&height=60&lines=Backend+Engineering+%7C+REST+APIs+%7C+Databases;Java+%7C+Node.js+%7C+Express.js+%7C+PostgreSQL;React+%7C+Next.js+%7C+TypeScript;Open-Source+CLI+Tools+in+Go+and+Python" alt="Backend Engineering | REST APIs | Databases; Java | Node.js | Express.js | PostgreSQL; React | Next.js | TypeScript; Open-Source CLI Tools in Go and Python" />
   </a>
-  <a href="https://github.com/Tirthraj-Raval">
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=Tirthraj-Raval&hide_border=true&card_width=338&theme=transparent" />
-  </a>
-  <a href="https://github.com/Tirthraj-Raval">
-    <img src="http://github-profile-summary-cards.vercel.app/api/cards/stats?username=Tirthraj-Raval&theme=transparent" />
-  </a>
-
 </p>
 
-<!-- ![stats](https://github-readme-stats.vercel.app/api/top-langs/?username=Tirthraj-Raval&hide=html,jupyter%20notebook&langs_count=15&layout=compact&theme=radical&hide_border=true) --->
+<p align="center">
+  <a href="https://tirthraj-raval-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-black?style=flat-square&logo=vercel" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/tirthraj-raval-773422263"><img src="https://img.shields.io/badge/LinkedIn-blue?style=flat-square&logo=linkedin" alt="LinkedIn"></a>
+  <a href="mailto:tirthrajraval1604@gmail.com"><img src="https://img.shields.io/badge/Email-red?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://leetcode.com/u/Tirthraj-Raval"><img src="https://img.shields.io/badge/LeetCode-orange?style=flat-square&logo=leetcode&logoColor=white" alt="LeetCode"></a>
+</p>
 
-![](https://komarev.com/ghpvc/?username=Tirthraj-Raval)
-<!-- [![wakatime](https://wakatime.com/badge/user/cef5ab56-b2e8-4d44-b0b1-460f56ab6126.svg)](https://wakatime.com/@cef5ab56-b2e8-4d44-b0b1-460f56ab6126) -->
+## About me
+
+I build and improve enterprise applications at Infinite Enterprise Consulting using Java, React, TypeScript and Oracle SQL. I joined as an intern in December 2025 and moved into a full-time role in June 2026. I graduated in Computer Science and Engineering from Ahmedabad University in 2026.
+
+My focus is backend engineering: designing APIs, modelling databases and writing the server-side logic that keeps an application reliable.
+
+Outside work I build my own projects, and I enjoy cars, sports and music.
+
+## Featured projects
+
+| Project | What it is | Stack |
+|---|---|---|
+| [Maintrix](https://github.com/Tirthraj-Raval/maintrix-system-design) | Maintenance management system for manufacturing plants. A role-based API for 6 user roles, backed by a PostgreSQL schema whose triggers enforce fault status rules, compute downtime and keep audit records | Express.js, TypeScript, PostgreSQL, React |
+| [CampusConnect](https://github.com/Tirthraj-Raval/CampusConnect) | Event platform for university clubs. An Express.js API on PostgreSQL, with Socket.IO for live seat counts and notifications | Node.js, Express.js, PostgreSQL, Socket.IO, Next.js |
+| [hypercar-colorscripts](https://github.com/Tirthraj-Raval/hypercar-colorscripts) | Open-source terminal tool that shows hypercar art from 690 free-license images across 29 brands | Go, Python, Shell |
+
+## Tech stack
+
+**Languages**
+
+![Java](https://img.shields.io/badge/Java-black?style=for-the-badge&logo=openjdk)
+![TypeScript](https://img.shields.io/badge/TypeScript-black?style=for-the-badge&logo=typescript)
+![JavaScript](https://img.shields.io/badge/JavaScript-black?style=for-the-badge&logo=javascript)
+![Python](https://img.shields.io/badge/Python-black?style=for-the-badge&logo=python)
+![Go](https://img.shields.io/badge/Go-black?style=for-the-badge&logo=go)
+![C++](https://img.shields.io/badge/C++-black?style=for-the-badge&logo=cplusplus)
+![C](https://img.shields.io/badge/C-black?style=for-the-badge&logo=c)
+![SQL](https://img.shields.io/badge/SQL-black?style=for-the-badge&logo=postgresql)
+![Bash](https://img.shields.io/badge/Bash-black?style=for-the-badge&logo=gnubash)
+
+**Backend**
+
+![Node.js](https://img.shields.io/badge/Node.js-black?style=for-the-badge&logo=nodedotjs)
+![Express.js](https://img.shields.io/badge/Express.js-black?style=for-the-badge&logo=express)
+![Socket.IO](https://img.shields.io/badge/Socket.IO-black?style=for-the-badge&logo=socketdotio)
+
+**Databases**
+
+![Oracle SQL](https://img.shields.io/badge/Oracle_SQL-black?style=for-the-badge&logo=oracle)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-black?style=for-the-badge&logo=postgresql)
+![Supabase](https://img.shields.io/badge/Supabase-black?style=for-the-badge&logo=supabase)
+![MongoDB](https://img.shields.io/badge/MongoDB-black?style=for-the-badge&logo=mongodb)
+![Redis](https://img.shields.io/badge/Redis-black?style=for-the-badge&logo=redis)
+
+**Frontend**
+
+![React](https://img.shields.io/badge/React-black?style=for-the-badge&logo=react)
+![Next.js](https://img.shields.io/badge/Next.js-black?style=for-the-badge&logo=nextdotjs)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-black?style=for-the-badge&logo=tailwindcss)
+![HTML5](https://img.shields.io/badge/HTML5-black?style=for-the-badge&logo=html5)
+![CSS3](https://img.shields.io/badge/CSS3-black?style=for-the-badge&logo=css3)
+
+**Cloud and tools**
+
+![AWS](https://img.shields.io/badge/AWS-black?style=for-the-badge&logo=amazonwebservices)
+![Vercel](https://img.shields.io/badge/Vercel-black?style=for-the-badge&logo=vercel)
+![Git](https://img.shields.io/badge/Git-black?style=for-the-badge&logo=git)
+![Linux](https://img.shields.io/badge/Linux-black?style=for-the-badge&logo=linux)
+
+## Certifications
+
+- AWS Academy Graduate: Cloud Foundations (2023)
+- AWS Academy Graduate: Data Engineering (2024)
+- The Complete Web Development Bootcamp, Udemy (2024)
+
+## GitHub stats
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Tirthraj-Raval&theme=transparent" alt="Profile details" />
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=Tirthraj-Raval&hide_border=true&card_width=338&theme=transparent" alt="GitHub streak" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Tirthraj-Raval&theme=transparent" alt="GitHub stats" />
+</p>
+
+<p align="center">
+  For work or collaboration, contact me at
+  <a href="mailto:tirthrajraval1604@gmail.com">tirthrajraval1604@gmail.com</a>
+  or on <a href="https://www.linkedin.com/in/tirthraj-raval-773422263">LinkedIn</a>.
+</p>
